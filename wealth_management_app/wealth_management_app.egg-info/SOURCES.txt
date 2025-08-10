@@ -1,0 +1,6 @@
+README.md
+setup.py
+wealth_management_app.egg-info/PKG-INFO
+wealth_management_app.egg-info/SOURCES.txt
+wealth_management_app.egg-info/dependency_links.txt
+wealth_management_app.egg-info/top_level.txt
